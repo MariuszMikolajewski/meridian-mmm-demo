@@ -1,0 +1,59 @@
+{
+  "description": "Ground truth used to generate data/simulated_mmm.csv",
+  "seed": 2026,
+  "n_geos": 20,
+  "n_weeks": 156,
+  "true_roi": {
+    "TV": 1.8,
+    "Search": 3.5,
+    "Social": 1.2,
+    "Display": 0.6
+  },
+  "media_share_of_revenue": 0.138,
+  "channels": {
+    "TV": {
+      "name": "TV",
+      "weekly_budget": 60000,
+      "cpm": 12.0,
+      "adstock_decay": 0.7,
+      "hill_ec": 1.2,
+      "hill_slope": 1.5,
+      "target_roi": 1.8,
+      "flighting": "bursts",
+      "beta": 0.053796193989332365
+    },
+    "Search": {
+      "name": "Search",
+      "weekly_budget": 25000,
+      "cpm": 30.0,
+      "adstock_decay": 0.1,
+      "hill_ec": 0.25,
+      "hill_slope": 1.0,
+      "target_roi": 3.5,
+      "flighting": "always_on",
+      "beta": 0.043361337730689585
+    },
+    "Social": {
+      "name": "Social",
+      "weekly_budget": 30000,
+      "cpm": 6.0,
+      "adstock_decay": 0.35,
+      "hill_ec": 1.5,
+      "hill_slope": 1.2,
+      "target_roi": 1.2,
+      "flighting": "always_on",
+      "beta": 0.018725803214236232
+    },
+    "Display": {
+      "name": "Display",
+      "weekly_budget": 15000,
+      "cpm": 3.0,
+      "adstock_decay": 0.25,
+      "hill_ec": 2.0,
+      "hill_slope": 1.0,
+      "target_roi": 0.6,
+      "flighting": "always_on",
+      "beta": 0.005280568972189781
+    }
+  }
+}
