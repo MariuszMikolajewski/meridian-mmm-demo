@@ -1,4 +1,4 @@
-google-meridian>=2.0
+google-meridian==2.2.2
 numpy
 pandas
 matplotlib
